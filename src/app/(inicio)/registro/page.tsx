@@ -1,1 +1,1 @@
-export default function Page() { return <div>En construcción</div>; }
+export default function Page() { return <div>En construccion</div>; }
